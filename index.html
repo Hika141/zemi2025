@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EeeGee CAFE - 木の香りと珈琲の薫り。あなたのための、止まり木みたいなカフェ。</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* カスタムスタイル */
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: #3a2e25; /* Dark Brown */
+            background-color: #fdfaf6; /* Off-white */
+        }
+        h1, h2, h3, h4, h5, h6, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-brown-dark { color: #5d4037; }
+        .text-brown-light { color: #8d6e63; }
+        .bg-brown-light { background-color: #d7ccc8; }
+        .bg-green-dark { background-color: #385149; }
+        .hover\:text-green-dark:hover { color: #385149; }
+
+        .hero-section {
+            height: 70vh;
+        }
+        /* ローディングスピナー */
+        .loader {
+            border: 4px solid #e0e0e0;
+            border-top: 4px solid #5d4037; /* Theme color */
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-serif text-brown-dark">EeeGee CAFE</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#concept" class="text-brown-light hover:text-green-dark transition-colors">Concept</a>
+                <a href="#menu" class="text-brown-light hover:text-green-dark transition-colors">Menu</a>
+                <a href="#gallery" class="text-brown-light hover:text-green-dark transition-colors">Gallery</a>
+                <a href="#faq" class="text-brown-light hover:text-green-dark transition-colors">Q&A</a>
+                <a href="#info" class="text-brown-light hover:text-green-dark transition-colors">Information</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-brown-dark">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <!-- モバイルメニュー -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#concept" class="block py-2 text-brown-light hover:text-green-dark">Concept</a>
+            <a href="#menu" class="block py-2 text-brown-light hover:text-green-dark">Menu</a>
+            <a href="#gallery" class="block py-2 text-brown-light hover:text-green-dark">Gallery</a>
+            <a href="#faq" class="block py-2 text-brown-light hover:text-green-dark">Q&A</a>
+            <a href="#info" class="block py-2 text-brown-light hover:text-green-dark">Information</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ヒーローセクション -->
+        <section class="hero-section bg-gray-300 bg-cover bg-center flex items-center justify-center text-white relative">
+            <div id="hero-image-container" class="absolute inset-0 w-full h-full">
+                 <div class="absolute inset-0 bg-black opacity-40"></div>
+                 <div class="w-full h-full flex justify-center items-center">
+                    <div class="loader"></div>
+                </div>
+            </div>
+            <div class="relative z-10 text-center px-4">
+                <h1 class="text-4xl md:text-6xl font-serif leading-tight">木の香りと珈琲の薫り。</h1>
+                <p class="mt-4 text-lg md:text-xl">あなたのための、止まり木みたいなカフェ。</p>
+            </div>
+        </section>
+
+        <!-- コンセプトセクション -->
+        <section id="concept" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="md:flex md:items-center md:space-x-12">
+                    <div class="md:w-1/2">
+                        <h2 class="text-4xl font-serif text-brown-dark mb-6">Easy-Goingな、時間を。</h2>
+                        <p class="text-brown-light leading-loose">
+                            「EeeGee CAFE」は、誰もが気軽に立ち寄れて、自分らしい時間を過ごせる「止まり木」のような場所。
+                            一杯ずつ丁寧にハンドドリップで淹れる本格的なコーヒーと、木のぬくもり溢れる空間が、忙しい日常を忘れさせてくれます。
+                            読書をしたり、友人と語らったり、時にはぼーっとしたり。世代を超えて、誰もが心からリラックスできる、あなたのもう一つの居場所です。
+                        </p>
+                    </div>
+                    <div class="md:w-1/2 mt-8 md:mt-0">
+                        <div id="concept-image-container" class="w-full h-96 bg-gray-200 rounded-lg shadow-lg flex justify-center items-center overflow-hidden">
+                            <div class="loader"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- メニューセクション -->
+        <section id="menu" class="bg-brown-light/20 py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-serif text-center text-brown-dark mb-12">Our Signature Menu</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- 商品1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div id="menu1-image-container" class="w-full h-64 bg-gray-200 flex justify-center items-center">
+                            <div class="loader"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-serif mb-2 text-brown-dark">EeeGeeブレンドコーヒー</h3>
+                            <p class="text-brown-light">バリスタが厳選した豆を使ったオリジナルブレンド。豊かなコクとすっきりした後味のバランスが絶妙です。</p>
+                        </div>
+                    </div>
+                    <!-- 商品2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div id="menu2-image-container" class="w-full h-64 bg-gray-200 flex justify-center items-center">
+                             <div class="loader"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-serif mb-2 text-brown-dark">ふわふわリコッタパンケーキ</h3>
+                            <p class="text-brown-light">雲のように軽く、口の中でとろける食感。季節のフルーツとカナダ産メープルシロップを添えて。</p>
+                        </div>
+                    </div>
+                    <!-- 商品3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div id="menu3-image-container" class="w-full h-64 bg-gray-200 flex justify-center items-center">
+                             <div class="loader"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-serif mb-2 text-brown-dark">濃厚バジルのチキンサンド</h3>
+                            <p class="text-brown-light">しっとり蒸し鶏とバジル＆クリームチーズのソースが絶品。香ばしいライ麦パンでサンドしました。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ギャラリーセクション -->
+        <section id="gallery" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-serif text-center text-brown-dark mb-12">Atmosphere</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div id="gallery1-image-container" class="col-span-2 row-span-2 w-full h-full min-h-[20rem] bg-gray-200 rounded-lg shadow-md flex justify-center items-center"><div class="loader"></div></div>
+                    <div id="gallery2-image-container" class="w-full h-full min-h-[9.75rem] bg-gray-200 rounded-lg shadow-md flex justify-center items-center"><div class="loader"></div></div>
+                    <div id="gallery3-image-container" class="w-full h-full min-h-[9.75rem] bg-gray-200 rounded-lg shadow-md flex justify-center items-center"><div class="loader"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- よくある質問セクション -->
+        <section id="faq" class="bg-brown-light/20 py-20">
+            <div class="container mx-auto px-6 max-w-3xl">
+                <h2 class="text-4xl font-serif text-center text-brown-dark mb-12">Q & A</h2>
+                <div class="space-y-4" id="faq-container">
+                    <!-- Q&A 1 -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <button class="w-full text-left flex justify-between items-center faq-toggle">
+                            <h4 class="font-semibold text-lg text-brown-dark">Wi-Fiや電源は使えますか？</h4>
+                            <span class="transform transition-transform duration-300 text-brown-light">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                            </span>
+                        </button>
+                        <div class="mt-4 text-brown-light hidden faq-answer">
+                            <p>はい、無料のWi-Fiをご利用いただけます。また、カウンター席と一部のテーブル席には電源もご用意しておりますので、お仕事や勉強にご活用ください。</p>
+                        </div>
+                    </div>
+                     <!-- Q&A 2 -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <button class="w-full text-left flex justify-between items-center faq-toggle">
+                            <h4 class="font-semibold text-lg text-brown-dark">カフェインレスのコーヒーはありますか？</h4>
+                            <span class="transform transition-transform duration-300 text-brown-light">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                            </span>
+                        </button>
+                        <div class="mt-4 text-brown-light hidden faq-answer">
+                            <p>はい、ご用意しております。ドリップコーヒーやカフェラテなどのエスプレッソドリンクで、美味しいカフェインレスコーヒーをお楽しみいただけます。お気軽にスタッフにお申し付けください。</p>
+                        </div>
+                    </div>
+                     <!-- Q&A 3 -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <button class="w-full text-left flex justify-between items-center faq-toggle">
+                            <h4 class="font-semibold text-lg text-brown-dark">子供を連れて行っても大丈夫ですか？</h4>
+                             <span class="transform transition-transform duration-300 text-brown-light">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                            </span>
+                        </button>
+                        <div class="mt-4 text-brown-light hidden faq-answer">
+                            <p>もちろんです。当店はあらゆる年代のお客様を歓迎しております。お子様用の椅子や、お子様にもお楽しみいただけるメニューもございますので、ご家族でごゆっくりお過ごしください。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 店舗情報セクション -->
+        <section id="info" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-serif text-center text-brown-dark mb-12">Information</h2>
+                <div class="md:flex md:space-x-12 bg-white p-8 md:p-12 rounded-lg shadow-lg">
+                    <div class="md:w-1/2 text-brown-light">
+                        <p class="mb-4"><strong>住所:</strong> 東京都渋谷区代官山町13-1</p>
+                        <p class="mb-4"><strong>営業時間:</strong> 9:00 - 19:00 (L.O. 18:30)</p>
+                        <p class="mb-4"><strong>電話番号:</strong> 03-2222-3333</p>
+                        <p class="mb-4"><strong>アクセス:</strong> 東急東横線「代官山」駅より徒歩3分</p>
+                    </div>
+                    <div class="md:w-1/2 mt-8 md:mt-0">
+                        <div class="w-full h-80 bg-gray-200 rounded-lg shadow-md flex items-center justify-center text-gray-400">
+                             <!-- Google Mapsの埋め込み用iframeをここに追加 -->
+                            <p>Google Map Placeholder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-green-dark text-white/80 py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; <span id="current-year"></span> EeeGee CAFE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // モバイルメニューのトグル
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // フッターの年を更新
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+            // Q&A アコーディオン
+            const faqToggles = document.querySelectorAll('.faq-toggle');
+            faqToggles.forEach(toggle => {
+                toggle.addEventListener('click', () => {
+                    const answer = toggle.nextElementSibling;
+                    const icon = toggle.querySelector('span');
+                    
+                    answer.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+
+            // 画像を逐次生成
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${apiKey}`;
+
+            const imagePrompts = [
+                { id: 'hero-image-container', prompt: 'A warm and inviting cafe interior with sunlight streaming through large windows, illuminating the rich textures of wooden tables and chairs. A gentle steam rises from a coffee cup on a foreground table. Photorealistic, cozy atmosphere, depth of field.' },
+                { id: 'concept-image-container', prompt: 'A diverse group of people of different ages happily chatting and laughing at a large communal wooden table in a bright, stylish cafe. The atmosphere is relaxed and friendly. Candid lifestyle photography.' },
+                { id: 'menu1-image-container', prompt: 'A professionally crafted cup of black coffee in a minimalist ceramic mug, placed on a dark wooden surface. A few roasted coffee beans are scattered nearby. Macro shot, rich brown tones, high-quality coffee photography.' },
+                { id: 'menu2-image-container', prompt: 'A stack of three thick, fluffy ricotta pancakes topped with fresh berries (strawberries, blueberries) and a dusting of powdered sugar. Maple syrup is being drizzled over them. Food photography, bright and appetizing, shallow depth of field.' },
+                { id: 'menu3-image-container', prompt: 'A gourmet basil chicken sandwich cut in half to show the delicious filling, served on a rustic wooden board with a side of small green salad. Natural light from a window. Food magazine style, fresh and healthy look.' },
+                { id: 'gallery1-image-container', prompt: 'Wide-angle shot of a beautiful cafe interior. The focus is on a long wooden counter where a barista is making latte art. Bookshelves and green plants decorate the background. Warm ambient lighting, architectural interior photography.' },
+                { id: 'gallery2-image-container', prompt: 'The charming facade of a corner cafe with large glass windows and a dark green wooden frame. A stylish sign with the name "EeeGee CAFE" hangs above the door. A bicycle is parked outside. Welcoming and picturesque, sunny day.' },
+                { id: 'gallery3-image-container', prompt: 'A top-down view of a perfect latte art in a wide ceramic cup. The intricate rosetta pattern is clear and beautiful. The cup sits on a wooden saucer. Coffee art, close-up.' }
+            ];
+
+            const generateAndSetImage = async (containerId, prompt) => {
+                const container = document.getElementById(containerId);
+                if (!container) return;
+
+                try {
+                    const payload = {
+                        instances: [{ prompt: prompt }],
+                        parameters: { "sampleCount": 1 }
+                    };
+
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
+                    const result = await response.json();
+                    
+                    if (result.predictions && result.predictions.length > 0 && result.predictions[0].bytesBase64Encoded) {
+                        const imageUrl = `data:image/png;base64,${result.predictions[0].bytesBase64Encoded}`;
+                        container.innerHTML = '';
+                        
+                        if (containerId === 'hero-image-container') {
+                            container.style.backgroundImage = `url(${imageUrl})`;
+                            container.style.backgroundSize = 'cover';
+                            container.style.backgroundPosition = 'center';
+                            const overlay = document.createElement('div');
+                            overlay.className = 'absolute inset-0 bg-black opacity-40';
+                            container.appendChild(overlay);
+                        } else {
+                            const img = document.createElement('img');
+                            img.src = imageUrl;
+                            img.alt = prompt;
+                            img.className = 'w-full h-full object-cover';
+                            container.appendChild(img);
+                        }
+                    } else {
+                        throw new Error('Image data not found in response.');
+                    }
+                } catch (error) {
+                    console.error(`Failed to generate image for ${containerId}:`, error);
+                    container.innerHTML = `<p class="text-red-500 p-4">画像生成エラー</p>`;
+                }
+            };
+            
+            const processImagesSequentially = async () => {
+                for (const item of imagePrompts) {
+                    await generateAndSetImage(item.id, item.prompt);
+                }
+            };
+
+            processImagesSequentially();
+        });
+    </script>
+
+</body>
+</html>
